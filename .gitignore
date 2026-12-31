@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.db
+*.db-*
+.runtime/
+.pytest_cache/
+.DS_Store
+*.key
+*.pem
+*.zip
+SparkLens.html

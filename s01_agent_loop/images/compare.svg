@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" aria-labelledby="title">
+<title id="title">结束一轮和完成任务 · 主循环 → 目标检查</title>
+<rect width="960" height="226" rx="18" fill="#f5f5ef"/>
+<g font-family="system-ui, sans-serif" fill="#232720">
+<text x="30" y="43" font-size="19" fill="#b83d18" font-weight="750">S01</text>
+<text x="101" y="44" font-size="23" fill="#232720" font-weight="700">结束一轮和完成任务</text>
+<text x="804" y="42" font-size="17" fill="#5a6156" font-weight="600">Xiamuxuxu</text>
+<rect x="28" y="71" width="442" height="131" rx="12" fill="#fffffc" stroke="#d4d9ce"/>
+<rect x="50" y="98" width="6" height="25" rx="3" fill="#e26c3c"/>
+<text x="70" y="119" font-size="23" fill="#22291f" font-weight="700">主循环</text>
+<text x="50" y="166" font-size="21" fill="#545f50" font-weight="500">模型不再请求工具时返回</text>
+<rect x="488" y="71" width="442" height="131" rx="12" fill="#263a32" stroke="#d4d9ce"/>
+<rect x="510" y="98" width="6" height="25" rx="3" fill="#e26c3c"/>
+<text x="530" y="119" font-size="23" fill="#f9fbf8" font-weight="700">目标检查</text>
+<text x="510" y="166" font-size="21" fill="#d4ebe1" font-weight="500">对照验收项核实已有证据</text>
+</g>
+</svg>
