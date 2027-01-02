@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="assets/logo.svg" width="88" alt="Agent Loop Lab">
+
 # Agent Loop Lab · Agent 工具调用实验
 
 [下载离线学习页](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html)　·　[17 章目录](#17-章目录)　·　[运行实验](#运行实验)　·　[English](README.en.md)
+
+</div>
 
 **模型已经说“做完了”，我怎么知道它真的做了？** 从一个查文件的例子开始，我把提出动作、执行工具、保存记录和验证结果分开来看。每一章都可以改一个条件，再对照程序实际给出的结果。
 

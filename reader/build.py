@@ -66,6 +66,8 @@ def compile_book() -> str:
         attach_code(lesson, folder)
     payload = json.dumps(lessons, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     template = (HERE / "template.html").read_text(encoding="utf-8")
+    logo = base64.b64encode((ROOT / "assets/logo.svg").read_bytes()).decode("ascii")
+    template = template.replace("__LOGO__", "data:image/svg+xml;base64," + logo)
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
     return template.replace("__LICENSE__", license_text).replace("__LESSONS__", payload)
 

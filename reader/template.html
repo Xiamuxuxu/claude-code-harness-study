@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>SparkLens · Xiamuxuxu 的 Claude Code Harness · 17 个模块</title>
+<link rel="icon" type="image/svg+xml" href="__LOGO__">
+<title>Agent Loop Lab · Xiamuxuxu 的 Claude Code Harness · 17 个模块</title>
 <style>
 :root{--paper:#fcfbf7;--ink:#232720;--dim:#686c64;--soft:#f1f1e9;--line:#dedfd5;--orange:#c3431c;--tint:#ffe9da;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--green:#247053}
 *{box-sizing:border-box}
@@ -18,7 +19,6 @@ svg{vertical-align:middle;flex:none}p,h1,h2,h3{margin:0}small,.mono{font-family:
 .shell{max-width:1560px;margin:auto;display:grid;grid-template-columns:266px minmax(0,1fr)}
 aside{height:100vh;height:100dvh;position:sticky;top:0;background:#f4f4ed;border-right:1px solid var(--line);display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:750;letter-spacing:-.8px;padding:22px 24px 16px}
-.mark{color:var(--orange)}
 .progress{padding:2px 25px 19px;border-bottom:1px solid var(--line)}
 .between,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .progress .between{font-size:12px;color:var(--dim);margin-bottom:8px}
@@ -91,7 +91,7 @@ pre{white-space:pre;overflow:auto;padding:17px 20px;tab-size:4;background:#20292
 dialog{border:0;padding:36px 0 0;max-width:98vw;max-height:95vh;border-radius:10px;overflow:auto}dialog::backdrop{background:#112218a6}dialog button{position:fixed;top:3vh;right:2vw;background:white;color:#363a30;padding:7px 15px;border-radius:10px;border:1px solid var(--line);box-shadow:0 5px 25px #0002}
 dialog img{display:block;width:min(1350px,96vw);min-width:850px}
 @media(min-width:1559px){.shell{border-left:1px solid var(--line)}}
-@media(max-width:1120px){.shell{grid-template-columns:228px minmax(0,1fr)}main{padding-inline:32px}.scene,.detail{padding-inline:20px}.node small{top:4px;left:7px}.tabs{gap:22px}.node{font-size:13px}}
+@media(max-width:1120px){.brand{font-size:20px;padding-inline:16px;gap:8px}.shell{grid-template-columns:228px minmax(0,1fr)}main{padding-inline:32px}.scene,.detail{padding-inline:20px}.node small{top:4px;left:7px}.tabs{gap:22px}.node{font-size:13px}}
 @media(max-width:880px){
 .shell{display:block}aside{position:fixed;z-index:5;width:267px;display:none}
 .open aside{display:flex}.open #scrim{display:block;position:fixed;inset:0;background:#21271a55;z-index:4}.open{overflow:hidden}
@@ -113,15 +113,15 @@ body{font-size:14px}main{padding-inline:16px}header{font-size:12px}.credit{font-
 <div class="shell">
 <div id="scrim" hidden></div>
 <aside id="drawer">
-<a class="brand" href="#s01"><svg width="35" height="35" viewBox="0 0 36 36" class="mark" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><ellipse cx="18" cy="18" rx="9.2" ry="16"/><ellipse cx="18" cy="18" rx="9.2" ry="16" transform="rotate(60 18 18)"/><ellipse cx="18" cy="18" rx="9.2" ry="16" transform="rotate(120 18 18)"/></g><circle cx="18" cy="18" r="3.5" fill="currentColor"/></svg>SparkLens</a>
+<a class="brand" href="#s01"><img src="__LOGO__" width="35" height="35" alt="">Agent Loop Lab</a>
 <div class="progress"><div class="between"><span>自测进度</span><small id="score"></small></div><div class="track"><i id="bar"></i></div></div>
 <nav id="chapters" aria-label="章节目录"></nav>
 </aside>
 <main>
 <header>
 <button id="menu" aria-expanded="false" aria-controls="drawer">☰　目录</button>
-<div><strong><span class="mobile">SparkLens</span><span class="desktop">Claude Code Harness · 17 个模块</span></strong><i>/</i><span class="desktop" id="group"></span></div>
-<a class="credit mono" href="https://github.com/Xiamuxuxu/claude-code-harness-study" rel="noreferrer" target="_blank">Xiamuxuxu ↗</a>
+<div><strong><span class="mobile">Agent Loop Lab</span><span class="desktop">Claude Code Harness · 17 个模块</span></strong><i>/</i><span class="desktop" id="group"></span></div>
+<a class="credit mono" href="https://github.com/Xiamuxuxu/agent-loop-lab" rel="noreferrer" target="_blank">Xiamuxuxu ↗</a>
 </header>
 <div class="headline"><div class="kicker" id="tag"></div><h1 id="title"></h1><p class="intro" id="intro"></p></div>
 <div class="tabs" id="tabs" aria-label="阅读方式"></div>

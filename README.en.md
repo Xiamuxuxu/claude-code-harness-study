@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="assets/logo.svg" width="88" alt="Agent Loop Lab">
+
 # Agent Loop Lab · 17 Claude Code Harness Experiments
 
 [中文](README.md) · [Offline reader](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html) · [Python launcher](run.py)
+
+</div>
 
 How can I tell whether an agent actually did the work? These 17 teaching experiments follow a task from the first decision to the final check. Each chapter has an executable example, a diagram and one condition to change. The numbering describes this course and does not claim to map internal source files.
 
