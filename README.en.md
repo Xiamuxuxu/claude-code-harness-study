@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="88" alt="拆招">
+<img src="assets/logo.svg" width="88" alt="光谱">
 
-# 拆招 · 17 Claude Code Harness Experiments
+# 光谱 (Spectrum) · 17 Claude Code Harness Experiments
 
-[中文](README.md) · [Offline reader](https://github.com/Xiamuxuxu/chaizhao/releases/latest/download/SparkLens.html) · [Python launcher](run.py)
+[中文](README.md) · [Offline reader](https://github.com/Xiamuxuxu/spectrum-agent-lab/releases/latest/download/SparkLens.html) · [Python launcher](run.py)
 
 </div>
 
 How can I tell whether an agent actually did the work? These 17 teaching experiments follow a task from the first decision to the final check. Each chapter has an executable example, a diagram and one condition to change. The numbering describes this course and does not claim to map internal source files.
 
-[![Recalling a study preference across sessions](assets/reader.png)](https://github.com/Xiamuxuxu/chaizhao/releases/latest/download/SparkLens.html)
+[![Recalling a study preference across sessions](assets/reader.png)](https://github.com/Xiamuxuxu/spectrum-agent-lab/releases/latest/download/SparkLens.html)
 
 The Chinese reader includes 17 step-by-step scenarios, 17 questions, 26 diagrams and the Python source. Download and open the HTML file locally. Reading and practice require no connection or account.
 

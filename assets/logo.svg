@@ -1,16 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <title>拆招</title>
-  <defs>
-    <linearGradient id="cinnabar" x1="22" y1="4" x2="105" y2="122" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fa7826"/><stop offset=".55" stop-color="#e74919"/><stop offset="1" stop-color="#bd2e16"/>
-    </linearGradient>
-  </defs>
-  <rect x="3" y="3" width="122" height="122" rx="29" fill="url(#cinnabar)"/>
-  <g fill="#fff">
-    <path d="M18 37h34v6a4 4 0 0 1-4 4H18zm13-17h11v77q0 11-11 11h-8l-4-11h9q3 0 3-3Z"/>
-    <path d="M16 69Q35 63 51 55v11Q35 74 19 80Z"/>
-    <path d="M57 28q24-2 43-10l7 10Q88 35 68 37v22c0 22-5 37-14 49l-9-7c9-11 12-23 12-43Z"/>
-    <path d="M64 49h46v6a4 4 0 0 1-4 4H64zm19 6h11v53H83z"/>
-    <path d="M73 67q23 7 39 16l-5 11Q91 84 70 77Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>光谱</title>
+  <rect width="32" height="32" rx="8" fill="#0f0f10"/>
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 16h6l15-10v20L11 16ZM11 16l15-3.5M11 16l15 3.5"/>
   </g>
 </svg>

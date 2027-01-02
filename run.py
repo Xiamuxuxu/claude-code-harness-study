@@ -7,7 +7,7 @@ import tempfile
 
 
 def main():
-    ap = argparse.ArgumentParser(description="拆招 · 17 个智能体离线实验")
+    ap = argparse.ArgumentParser(description="光谱 · 17 个智能体离线实验")
     ap.add_argument("chapter", nargs="?", default="all", help="例如 09、s09 或 all")
     tag = ap.parse_args().chapter
     if tag != "all":

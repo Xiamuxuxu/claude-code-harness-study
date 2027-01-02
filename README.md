@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="88" alt="拆招">
+<img src="assets/logo.svg" width="88" alt="光谱">
 
-# 拆招 · 智能体工具调用实验
+# 光谱（Spectrum）· 智能体工具调用实验
 
-[下载离线学习页](https://github.com/Xiamuxuxu/chaizhao/releases/latest/download/SparkLens.html)　·　[17 章目录](#17-章目录)　·　[运行实验](#运行实验)　·　[English](README.en.md)
+[下载离线学习页](https://github.com/Xiamuxuxu/spectrum-agent-lab/releases/latest/download/SparkLens.html)　·　[17 章目录](#17-章目录)　·　[运行实验](#运行实验)　·　[English](README.en.md)
 
 </div>
 
@@ -12,9 +12,9 @@
 
 这是我对 Claude Code 工作机制的教学拆解。编号用于安排学习顺序，s15 把前面学过的机制接到同一次任务里。所有实验均为教学实现，不代表官方内部结构。
 
-[![第九章，按主题取回学习偏好](assets/reader.png)](https://github.com/Xiamuxuxu/chaizhao/releases/latest/download/SparkLens.html)
+[![第九章，按主题取回学习偏好](assets/reader.png)](https://github.com/Xiamuxuxu/spectrum-agent-lab/releases/latest/download/SparkLens.html)
 
-**不写代码也可以学。** 下载[离线讲义](https://github.com/Xiamuxuxu/chaizhao/releases/latest/download/SparkLens.html)（下载文件仍用旧名 `SparkLens.html`），在浏览器中打开。任选一章，先点四个步骤看情景演示，再做一道自测。切到「完整讲义」可以看原理图和动手实验，选择「Python 源码」能直接定位关键实现。阅读器内含 17 个演示、17 道自测和 26 张原理图，离线可用。答对的章节会在浏览器允许时保存在本地。
+**不写代码也可以学。** 下载[离线讲义](https://github.com/Xiamuxuxu/spectrum-agent-lab/releases/latest/download/SparkLens.html)（下载文件仍用旧名 `SparkLens.html`），在浏览器中打开。任选一章，先点四个步骤看情景演示，再做一道自测。切到「完整讲义」可以看原理图和动手实验，选择「Python 源码」能直接定位关键实现。阅读器内含 17 个演示、17 道自测和 26 张原理图，离线可用。答对的章节会在浏览器允许时保存在本地。
 
 ## 我最想弄明白的四个问题
 
@@ -85,7 +85,7 @@ python3 s16_workflow_runtime/code.py resume
 
 ## 构建单文件阅读器
 
-下列依赖仅用于把讲义和代码排版成可离线打开的 HTML。生成的文件为 `拆招.html`。
+下列依赖仅用于把讲义和代码排版成可离线打开的 HTML。生成的文件为 `光谱.html`。
 
 ```sh
 python3 -m venv .venv
