@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <link rel="icon" type="image/svg+xml" href="__LOGO__">
-<title>Agent Loop Lab · Xiamuxuxu 的 Claude Code Harness · 17 个模块</title>
+<title>拆招 · 智能体工具调用实验</title>
 <style>
 :root{--paper:#fcfbf7;--ink:#232720;--dim:#686c64;--soft:#f1f1e9;--line:#dedfd5;--orange:#c3431c;--tint:#ffe9da;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--green:#247053}
 *{box-sizing:border-box}
@@ -113,15 +113,15 @@ body{font-size:14px}main{padding-inline:16px}header{font-size:12px}.credit{font-
 <div class="shell">
 <div id="scrim" hidden></div>
 <aside id="drawer">
-<a class="brand" href="#s01"><img src="__LOGO__" width="35" height="35" alt="">Agent Loop Lab</a>
+<a class="brand" href="#s01"><img src="__LOGO__" width="35" height="35" alt="">拆招</a>
 <div class="progress"><div class="between"><span>自测进度</span><small id="score"></small></div><div class="track"><i id="bar"></i></div></div>
 <nav id="chapters" aria-label="章节目录"></nav>
 </aside>
 <main>
 <header>
 <button id="menu" aria-expanded="false" aria-controls="drawer">☰　目录</button>
-<div><strong><span class="mobile">Agent Loop Lab</span><span class="desktop">Claude Code Harness · 17 个模块</span></strong><i>/</i><span class="desktop" id="group"></span></div>
-<a class="credit mono" href="https://github.com/Xiamuxuxu/agent-loop-lab" rel="noreferrer" target="_blank">Xiamuxuxu ↗</a>
+<div><strong><span class="mobile">拆招</span><span class="desktop">智能体工具调用实验 · 17 章</span></strong><i>/</i><span class="desktop" id="group"></span></div>
+<a class="credit mono" href="https://github.com/Xiamuxuxu/chaizhao" rel="noreferrer" target="_blank">Xiamuxuxu ↗</a>
 </header>
 <div class="headline"><div class="kicker" id="tag"></div><h1 id="title"></h1><p class="intro" id="intro"></p></div>
 <div class="tabs" id="tabs" aria-label="阅读方式"></div>
@@ -248,7 +248,7 @@ function render(){
   const [id,mode]=location.hash.slice(1).split("/");
   idx=Math.max(0,book.findIndex(l=>l.id===id));lesson=book[idx];
   tab=["read","code"].includes(mode)?mode:"play";
-  document.title=lesson.id+" "+lesson.title+" · Xiamuxuxu";
+  document.title=lesson.id+" "+lesson.title+" · 拆招";
   $("title").textContent=lesson.title;$("intro").textContent=lesson.idea;
   $("tag").textContent=lesson.id+"  /  "+lesson.en;
   $("group").textContent=groups[Object.keys(groups).filter(k=>Number(k)<=idx).pop()];
