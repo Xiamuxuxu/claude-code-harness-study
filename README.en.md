@@ -1,10 +1,10 @@
-# Claude Code Harness in 17 modules · Xiamuxuxu
+# Agent Loop Lab · 17 Claude Code Harness Experiments
 
-[中文](README.md) · [Offline reader](https://github.com/Xiamuxuxu/claude-code-harness-study/releases/latest/download/SparkLens.html) · [Python launcher](run.py)
+[中文](README.md) · [Offline reader](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html) · [Python launcher](run.py)
 
 How can I tell whether an agent actually did the work? These 17 teaching experiments follow a task from the first decision to the final check. Each chapter has an executable example, a diagram and one condition to change. The numbering describes this course and does not claim to map internal source files.
 
-[![Recalling a study preference across sessions](assets/reader.png)](https://github.com/Xiamuxuxu/claude-code-harness-study/releases/latest/download/SparkLens.html)
+[![Recalling a study preference across sessions](assets/reader.png)](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html)
 
 The Chinese reader includes 17 step-by-step scenarios, 17 questions, 26 diagrams and the Python source. Download and open the HTML file locally. Reading and practice require no connection or account.
 

@@ -1,14 +1,14 @@
-# Xiamuxuxu 的 Claude Code Harness · 17 个模块
+# Agent Loop Lab · Agent 工具调用实验
 
-[下载离线学习页](https://github.com/Xiamuxuxu/claude-code-harness-study/releases/latest/download/SparkLens.html)　·　[17 章目录](#17-章目录)　·　[运行实验](#运行实验)　·　[English](README.en.md)
+[下载离线学习页](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html)　·　[17 章目录](#17-章目录)　·　[运行实验](#运行实验)　·　[English](README.en.md)
 
 **模型已经说“做完了”，我怎么知道它真的做了？** 从一个查文件的例子开始，我把提出动作、执行工具、保存记录和验证结果分开来看。每一章都可以改一个条件，再对照程序实际给出的结果。
 
 这是我对 Claude Code 工作机制的教学拆解。编号用于安排学习顺序，s15 把前面学过的机制接到同一次任务里。所有实验均为教学实现，不代表官方内部结构。
 
-[![第九章，按主题取回学习偏好](assets/reader.png)](https://github.com/Xiamuxuxu/claude-code-harness-study/releases/latest/download/SparkLens.html)
+[![第九章，按主题取回学习偏好](assets/reader.png)](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html)
 
-**不写代码也可以学。** 下载 [SparkLens.html](https://github.com/Xiamuxuxu/claude-code-harness-study/releases/latest/download/SparkLens.html)，在浏览器中打开。任选一章，先点四个步骤看情景演示，再做一道自测。切到「完整讲义」可以看原理图和动手实验，选择「Python 源码」能直接定位关键实现。阅读器内含 17 个演示、17 道自测和 26 张原理图，离线可用。答对的章节会在浏览器允许时保存在本地。
+**不写代码也可以学。** 下载 [SparkLens.html](https://github.com/Xiamuxuxu/agent-loop-lab/releases/latest/download/SparkLens.html)，在浏览器中打开。任选一章，先点四个步骤看情景演示，再做一道自测。切到「完整讲义」可以看原理图和动手实验，选择「Python 源码」能直接定位关键实现。阅读器内含 17 个演示、17 道自测和 26 张原理图，离线可用。答对的章节会在浏览器允许时保存在本地。
 
 ## 我最想弄明白的四个问题
 
